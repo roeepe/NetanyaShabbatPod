@@ -3,6 +3,7 @@ import sys
 import json
 import logging
 import subprocess
+import uuid
 from datetime import datetime
 import pytz
 from feedgen.feed import FeedGenerator
@@ -96,6 +97,12 @@ def upload_to_github_release(github_token, repo_name, tag_name, file_path):
                 return asset.browser_download_url
     return None
 
+OP3 = 'https://op3.dev/e'
+# podcast:guid לפי התקן של podcastindex: UUIDv5 של כתובת הפיד בלי https:// (כך גם OP3 משייך כל הורדה לפודקאסט)
+FEED_URL = 'https://roeepe.github.io/NetanyaShabbatPod/rss.xml'
+PODCAST_GUID = str(uuid.uuid5(uuid.UUID('ead4c236-bf58-58c6-a2c6-a6b28d128cb6'), FEED_URL[8:]))
+
+
 def credit_line(config):
     # שורת ההפקה בסוף כל פרק ובתיאור הפודקאסט (רועי, 23/11/2026: «שבכל פרק יהיה כתוב הפקה סטודיו תכלית»).
     # נוסף בזמן בניית הפיד ולא נשמר ב-episodes.json, כך שהחלפת הקישור (לעמוד יצירת הפודקאסטים, כשייבנה) = שורה ב-podcast_info.json.
@@ -145,10 +152,13 @@ def generate_rss(config, episodes, output_file):
         upload_date = upload_date.replace(tzinfo=pytz.UTC)
         fe.published(upload_date)
         
-        # Podtrac Prefix for analytics
+        # ספירת הורדות (29/11/2026, upgrades:t18): קובץ השמע עובר קודם דרך OP3 — שירות ספירה חינמי ופתוח
+        # שמפנה מיד לאותו קובץ ורושם כל בקשה (כמו בפודקאסטים של הרב בן ציון; במקום הקידומת של Podtrac,
+        # שאיש לא קרא את הנתונים שלה). אותו guid ואותו קובץ — פרק שכבר יצא לא מתחלף אצל המאזין.
+        # הספירה עצמה בשרת: ~/channel-pod/op3_count.py. OP3 נפל → OP3 = '' כאן, והפיד חוזר לקישור הישיר.
         audio_url_for_rss = ep['audio_url']
-        if audio_url_for_rss.startswith('https://'):
-            audio_url_for_rss = 'https://dts.podtrac.com/redirect.mp3/' + audio_url_for_rss[8:]
+        if OP3 and audio_url_for_rss.startswith('https://'):
+            audio_url_for_rss = f"{OP3},pg={PODCAST_GUID}/" + audio_url_for_rss[8:]
         
         # Enclosure
         fe.enclosure(audio_url_for_rss, str(ep.get('file_size', 0)), 'audio/mpeg')
@@ -232,7 +242,10 @@ def main():
     # שורת הפקה שנוספה או השתנתה ב-podcast_info.json → בונים מחדש גם בלי פרק חדש (פעם אחת, לא בכל ריצה).
     credit_missing = bool(credit_line(config)) and os.path.exists('rss.xml') and \
         credit_line(config) not in open('rss.xml', encoding='utf-8').read()
-    if new_episodes_found or credit_missing or not os.path.exists('rss.xml'):
+    # הקידומת של OP3 שנוספה או הוסרה → בונים מחדש פעם אחת (אותו עיקרון).
+    op3_mismatch = os.path.exists('rss.xml') and \
+        (bool(OP3) != ('op3.dev/e,pg=' in open('rss.xml', encoding='utf-8').read()))
+    if new_episodes_found or credit_missing or op3_mismatch or not os.path.exists('rss.xml'):
         generate_rss(config, episodes, 'rss.xml')
     else:
         logging.info("No new episodes to process.")
