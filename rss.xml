@@ -14,7 +14,7 @@
       <link>https://roeepe.github.io/NetanyaShabbatPod/</link>
     </image>
     <language>he</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:09:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:02:06 +0000</lastBuildDate>
     <itunes:author>ישיבת בית אל - נתניה</itunes:author>
     <itunes:category text="Education"/>
     <itunes:image href="https://roeepe.github.io/NetanyaShabbatPod/podcast_cover.jpg"/>
@@ -23,6 +23,26 @@
       <itunes:name>ישיבת בית אל - נתניה</itunes:name>
       <itunes:email>ybe.net613@gmail.com</itunes:email>
     </itunes:owner>
+    <item>
+      <title>דין שעון שבת וגדרי גרמא למעשה | הרב אריאל כהן שליט"א</title>
+      <description>לצפייה בסרטון המקורי ביוטיוב: https://www.youtube.com/watch?v=kxG3VkE1cIg
+
+הפקה: יפוצו – https://clips.tachlitai.co.il/podcast</description>
+      <guid isPermaLink="false">kxG3VkE1cIg</guid>
+      <enclosure url="https://op3.dev/e,pg=5ea29fd2-ea91-5621-a085-d85527b5e0b6/github.com/roeepe/NetanyaShabbatPod/releases/download/kxG3VkE1cIg/kxG3VkE1cIg.mp3" length="79037613" type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:image href="https://i.ytimg.com/vi/kxG3VkE1cIg/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>מה בין גרמא לקירוב כיבוי? | הרב אריאל כהן שליט"א</title>
+      <description>לצפייה בסרטון המקורי ביוטיוב: https://www.youtube.com/watch?v=brVCJMApJOA
+
+הפקה: יפוצו – https://clips.tachlitai.co.il/podcast</description>
+      <guid isPermaLink="false">brVCJMApJOA</guid>
+      <enclosure url="https://op3.dev/e,pg=5ea29fd2-ea91-5621-a085-d85527b5e0b6/github.com/roeepe/NetanyaShabbatPod/releases/download/brVCJMApJOA/brVCJMApJOA.mp3" length="27096237" type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:image href="https://i.ytimg.com/vi/brVCJMApJOA/hqdefault.jpg"/>
+    </item>
     <item>
       <title>האם מותר לרופא או חייל לשבות בביתם על אף שיצטרכו ליסוע בשבת? | הרב אריאל כהן שליט"א</title>
       <description>לצפייה בסרטון המקורי ביוטיוב: https://www.youtube.com/watch?v=86pDQXhuxy0
