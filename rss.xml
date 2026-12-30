@@ -14,7 +14,7 @@
       <link>https://roeepe.github.io/NetanyaShabbatPod/</link>
     </image>
     <language>he</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:02:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:01:48 +0000</lastBuildDate>
     <itunes:author>ישיבת בית אל - נתניה</itunes:author>
     <itunes:category text="Education"/>
     <itunes:image href="https://roeepe.github.io/NetanyaShabbatPod/podcast_cover.jpg"/>
@@ -23,6 +23,26 @@
       <itunes:name>ישיבת בית אל - נתניה</itunes:name>
       <itunes:email>ybe.net613@gmail.com</itunes:email>
     </itunes:owner>
+    <item>
+      <title>דיני תוספת שבת - חלק א' | הרב אריאל כהן שליט"א</title>
+      <description>לצפייה בסרטון המקורי ביוטיוב: https://www.youtube.com/watch?v=nX3iu625gEc
+
+הפקה: יפוצו – https://clips.tachlitai.co.il/podcast</description>
+      <guid isPermaLink="false">nX3iu625gEc</guid>
+      <enclosure url="https://op3.dev/e,pg=5ea29fd2-ea91-5621-a085-d85527b5e0b6/github.com/roeepe/NetanyaShabbatPod/releases/download/nX3iu625gEc/nX3iu625gEc.mp3" length="49913901" type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:image href="https://i.ytimg.com/vi/nX3iu625gEc/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>האם מותר להתקלח בשבת? - עיון בדין רחיצה בשבת | הרב אריאל כהן שליט"א</title>
+      <description>לצפייה בסרטון המקורי ביוטיוב: https://www.youtube.com/watch?v=XcxpBZZN44M
+
+הפקה: יפוצו – https://clips.tachlitai.co.il/podcast</description>
+      <guid isPermaLink="false">XcxpBZZN44M</guid>
+      <enclosure url="https://op3.dev/e,pg=5ea29fd2-ea91-5621-a085-d85527b5e0b6/github.com/roeepe/NetanyaShabbatPod/releases/download/XcxpBZZN44M/XcxpBZZN44M.mp3" length="54817965" type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:image href="https://i.ytimg.com/vi/XcxpBZZN44M/hqdefault.jpg"/>
+    </item>
     <item>
       <title>דין שעון שבת וגדרי גרמא למעשה | הרב אריאל כהן שליט"א</title>
       <description>לצפייה בסרטון המקורי ביוטיוב: https://www.youtube.com/watch?v=kxG3VkE1cIg
