@@ -14,7 +14,7 @@
       <link>https://roeepe.github.io/NetanyaShabbatPod/</link>
     </image>
     <language>he</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:01:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:01:36 +0000</lastBuildDate>
     <itunes:author>ישיבת בית אל - נתניה</itunes:author>
     <itunes:category text="Education"/>
     <itunes:image href="https://roeepe.github.io/NetanyaShabbatPod/podcast_cover.jpg"/>
@@ -23,6 +23,16 @@
       <itunes:name>ישיבת בית אל - נתניה</itunes:name>
       <itunes:email>ybe.net613@gmail.com</itunes:email>
     </itunes:owner>
+    <item>
+      <title>גדרים בהדלקת נרות שבת | הרב אריאל כהן שליט"א</title>
+      <description>לצפייה בסרטון המקורי ביוטיוב: https://www.youtube.com/watch?v=UMQUq20AbfU
+
+הפקה: יפוצו – https://clips.tachlitai.co.il/podcast</description>
+      <guid isPermaLink="false">UMQUq20AbfU</guid>
+      <enclosure url="https://op3.dev/e,pg=5ea29fd2-ea91-5621-a085-d85527b5e0b6/github.com/roeepe/NetanyaShabbatPod/releases/download/UMQUq20AbfU/UMQUq20AbfU.mp3" length="75996909" type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:image href="https://i.ytimg.com/vi/UMQUq20AbfU/hqdefault.jpg"/>
+    </item>
     <item>
       <title>דיני תוספת שבת - חלק א' | הרב אריאל כהן שליט"א</title>
       <description>לצפייה בסרטון המקורי ביוטיוב: https://www.youtube.com/watch?v=nX3iu625gEc
